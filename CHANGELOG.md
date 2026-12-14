@@ -5,6 +5,11 @@ This project adheres to [Semantic Versioning](http://semver.org/).
 
 ## [Unreleased]
 
+## [25.104.6] - 2026-12-14
+### Changed
+- Update the parent `maven-framework-parent-pom` and `maven-common-bom` to 25.104.6, which move to `maven-parent-pom`
+  25.104.3, whose coveralls plugin now resolves its `jakarta.xml.bind-api` dependency (2.3.3)
+
 ## [25.104.5] - 2026-11-30
 ### Security
 - Updated the parent `maven-framework-parent-pom` and `maven-common-bom` to 25.104.5: guava 33.5.0-jre → 33.8.0-jre
